@@ -1,0 +1,28 @@
+{
+  "name": "varad-skills",
+  "owner": {
+    "name": "Varad Bhoir"
+  },
+  "plugins": [
+    {
+      "name": "blender-model-enhancer",
+      "source": "./plugins/blender-model-enhancer",
+      "description": "Audit and clean a mesh, then add geometric and surface detail"
+    },
+    {
+      "name": "blender-camera-animations",
+      "source": "./plugins/blender-camera-animations",
+      "description": "Turntable, loop, zoom, dolly and crane product shots"
+    },
+    {
+      "name": "blender-image-to-3d",
+      "source": "./plugins/blender-image-to-3d",
+      "description": "Turn 1-4 photos into a textured model with the Meshy API"
+    },
+    {
+      "name": "blender-product-studio",
+      "source": "./plugins/blender-product-studio",
+      "description": "Studio lighting, PolyHaven assets, material variants, web export"
+    }
+  ]
+}
